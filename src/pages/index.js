@@ -30,7 +30,7 @@ const heroSlides = [
     desc: "Visualize your Odoo data with powerful Tableau dashboards",
     rating: 4.8,
     ratingCount: 114,
-    image: "/images/hero/tableau-setup.png",
+    image: "/images/tableau_direct_connector/tableauillustrator.jpeg",
   },
   {
     title: "React with Odoo",
@@ -38,7 +38,7 @@ const heroSlides = [
     desc: "Build modern cross-platform applications with React and Odoo",
     rating: 4.9,
     ratingCount: 45,
-    image: "/images/hero/react-odoo.png",
+    image: "/images/blogs/can-we-add-react.png",
   },
 ];
 
@@ -63,30 +63,7 @@ export default function HomePage() {
     return () => clearInterval(timer);
   }, []);
 
-  // Typewriter effect
-  useEffect(() => {
-    const timer = setInterval(() => {
-      const currentString = typewriterTexts[typeIndex];
-      if (isTyping) {
-        if (charIndex < currentString.length) {
-          setTypeText(currentString.substring(0, charIndex + 1));
-          setCharIndex((c) => c + 1);
-        } else {
-          setIsTyping(false);
-        }
-      } else {
-        if (charIndex > 0) {
-          setTypeText(currentString.substring(0, charIndex - 1));
-          setCharIndex((c) => c - 1);
-        } else {
-          setIsTyping(true);
-          setTypeIndex((i) => (i + 1) % typewriterTexts.length);
-        }
-      }
-    }, 100);
-    return () => clearInterval(timer);
-  }, [typeIndex, charIndex, isTyping]);
-
+  
   const slide = heroSlides[currentSlide];
   const bestSeller = PRODUCTS.find((p) => p.isBestSeller);
 
@@ -151,7 +128,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="mt-8 flex flex-wrap gap-4 items-center">
+            {/* <div className="mt-8 flex flex-wrap gap-4 items-center">
               <Link
                 href="/products/odoo-power-bi-direct-connector"
                 className="btn-primary text-lg px-8 py-3"
@@ -161,13 +138,9 @@ export default function HomePage() {
               <span className="text-white/70 text-sm">
                 Starting from only $499/yearly.
               </span>
-            </div>
+            </div> */}
 
-            <div className="mt-4 h-8">
-              <span className="text-brand-green font-semibold typewriter-cursor">
-                {typeText}
-              </span>
-            </div>
+         
           </div>
 
           {/* Right image */}
@@ -867,7 +840,6 @@ export default function HomePage() {
         </p>
         <ul className="mx-auto flex max-w-[790px] flex-wrap justify-center gap-x-5 gap-y-4 lg:gap-x-9 lg:gap-y-5">
           <li className="opacity-60 dark:opacity-80 lg:flex lg:items-center lg:justify-center">
-            <a href="#">
               <Image
                 loading="lazy"
                 className="grayscale max-w-[60px] sm:max-w-[80px] lg:max-w-[100px] xl:max-w-[120px]"
@@ -876,10 +848,8 @@ export default function HomePage() {
                 width={120}
                 height={60}
               />
-            </a>
           </li>
           <li className="opacity-60 dark:opacity-80 lg:flex lg:items-center lg:justify-center">
-            <a href="#">
               <Image
                 loading="lazy"
                 className="grayscale max-w-[60px] sm:max-w-[80px] lg:max-w-[100px] xl:max-w-[120px]"
@@ -888,10 +858,8 @@ export default function HomePage() {
                 width={120}
                 height={60}
               />
-            </a>
           </li>
           <li className="opacity-60 transition hover:opacity-100 dark:opacity-80 lg:flex lg:items-center lg:justify-center">
-            <a href="#">
               <Image
                 loading="lazy"
                 className="grayscale max-w-[60px] sm:max-w-[80px] lg:max-w-[100px] xl:max-w-[120px]"
@@ -900,10 +868,8 @@ export default function HomePage() {
                 width={120}
                 height={60}
               />
-            </a>
           </li>
           <li className="opacity-60 transition hover:opacity-100 dark:opacity-80 lg:flex lg:items-center lg:justify-center">
-            <a href="/customers/myfitnesspal">
               <Image
                 loading="lazy"
                 className="grayscale max-w-[60px] sm:max-w-[80px] lg:max-w-[100px] xl:max-w-[120px]"
@@ -912,10 +878,8 @@ export default function HomePage() {
                 width={120}
                 height={60}
               />
-            </a>
           </li>
           <li className="opacity-60 dark:opacity-80 lg:flex lg:items-center lg:justify-center">
-            <a href="#">
               <Image
                 loading="lazy"
                 className="grayscale max-w-[60px] sm:max-w-[80px] lg:max-w-[100px] xl:max-w-[120px]"
@@ -924,10 +888,8 @@ export default function HomePage() {
                 width={120}
                 height={60}
               />
-            </a>
           </li>
           <li className="opacity-60 transition hover:opacity-100 dark:opacity-80 lg:flex lg:items-center lg:justify-center">
-            <a href="/customers/attentive">
               <Image
                 loading="lazy"
                 className="grayscale max-w-[60px] sm:max-w-[80px] lg:max-w-[100px] xl:max-w-[120px]"
@@ -936,10 +898,8 @@ export default function HomePage() {
                 width={120}
                 height={60}
               />
-            </a>
           </li>
           <li className="opacity-60 dark:opacity-80 lg:flex lg:items-center lg:justify-center">
-            <a href="#">
               <Image
                 loading="lazy"
                 className="grayscale max-w-[60px] sm:max-w-[80px] lg:max-w-[100px] xl:max-w-[120px]"
@@ -948,7 +908,6 @@ export default function HomePage() {
                 width={120}
                 height={60}
               />
-            </a>
           </li>
         </ul>
       </div>
@@ -987,7 +946,7 @@ export default function HomePage() {
               >
                 <img
                   className="object-contain"
-                  src="https://techneith.com/static/images/power_bi_connector/biconnectorillustration.jpeg"
+                  src="/images/power_bi_connector/biconnectorillustration.jpeg"
                   style={{ height: "inherit", width: "inherit" }}
                   alt="Odoo Power BI Direct Connector"
                 />
@@ -1091,7 +1050,7 @@ export default function HomePage() {
               >
                 <img
                   className="object-contain"
-                  src="https://techneith.com/static/images/tableau_direct_connector/tableauillustrator.jpeg"
+                  src="/images/tableau_direct_connector/tableauillustrator.jpeg"
                   style={{ height: "inherit", width: "inherit" }}
                   alt="Tableau Odoo Direct Connector"
                 />
@@ -1274,7 +1233,7 @@ export default function HomePage() {
           <div className="grid-blog">
             <div id="blog-card" className="card__image">
               <img
-                src="https://techneith.com/media/images/blogs/Hire.png"
+                src="/images/blogs/Hire.png"
                 alt="hire odoo developers"
               />
               <div className="card__overlay card__overlay--indigo">

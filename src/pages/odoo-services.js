@@ -110,22 +110,24 @@ export default function OdooServicesPage() {
             title="Why Choose Techneith?"
             subtitle="We bring expertise, reliability, and innovation to every project."
           />
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              { title: 'Expert Team', desc: 'Experienced Odoo developers with deep ERP knowledge.', icon: '/images/icons/team.png' },
-              { title: 'Affordable Pricing', desc: 'Competitive costs without compromising on quality.', icon: '/images/icons/pricing.png' },
-              { title: '24hr Support', desc: 'Get help when you need it with our responsive support team.', icon: '/images/icons/support.png' },
-              { title: 'Global Reach', desc: 'Serving businesses across the globe from Toronto, Canada.', icon: '/images/icons/global.png' },
-            ].map((item) => (
-              <div key={item.title} className="text-center p-6">
-                <div className="w-14 h-14 mx-auto mb-4">
-                  <img src={item.icon} alt={item.title} className="w-full h-full object-contain" loading="lazy" />
-                </div>
-                <h3 className="font-semibold text-brand-navy mb-2">{item.title}</h3>
-                <p className="text-sm text-gray-600">{item.desc}</p>
-              </div>
-            ))}
-          </div>
+          <div class="w-full px-3 sm:px-10 xl:px-60 ">
+       
+        <p class="text-sm text-justify lg:text-lg text-gray-700">The three T's—Trust, Transparency, and Total
+          Commitment—are core values of Techneith, and they guarantee that our customers can always trust us. We have a
+          committed team that makes sure you can utilise any of our products without facing any inconveniences.
+          We offer consumers the most affordable solutions that they can rely on indefinitely. As a team, we are
+          committed
+          to providing you with the best solution possible because we firmly believe in what we do. We at Techneith have
+          the most competitive costs with respect to the services provided by us when compared to our other competitors
+          and we as a team also ensure that the flexibility of the client and comfort is our top most priority.
+        </p>
+        <p class="text-sm lg:text-lg mb-10 my-6 text-gray-700">We at Techneith are the upcoming pioneers of the new era
+          of
+          data driven technology and IT solutions.</p>
+        <div class="flex justify-center w-full">
+          <a data-aos="fade" href="/blogs" class="shadow-lg bg-[#2582CE] px-6 py-3 text-white font-semibold rounded-md aos-init">Checkout Our Blogs</a>
+        </div>
+      </div>
         </div>
       </section>
 

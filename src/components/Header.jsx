@@ -120,7 +120,7 @@ export default function Header() {
                           <h3 className="text-lg text-[#1a3454] font-semibold pb-3 border-b-2 border-[#1a3454]">Resources</h3>
                           <ul className="text-[#333] mt-3 space-y-3">
                             <li><a href="/resources/odoo-power-bi-connector-installation-guide/" className="hover:text-[#1a3454] text-sm">Odoo PowerBI Connector Manual</a></li>
-                            <li><a href="/static/images/manual/Tableau-Manual.pdf" download className="hover:text-[#1a3454] text-sm">Odoo Tableau Connector Manual</a></li>
+                            <li><a href="/images/manual/Tableau-Manual.pdf" download className="hover:text-[#1a3454] text-sm">Odoo Tableau Connector Manual</a></li>
                             <li><a href="/resources/data-model-guide/" className="hover:text-[#1a3454] text-sm">Odoo Data Model User Guide</a></li>
                           </ul>
                         </div>

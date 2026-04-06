@@ -61,13 +61,10 @@ export default function BlogDetailPage({ blog }) {
             <img src={blog.image} alt={blog.title} className="w-full h-64 md:h-80 object-cover" />
           </div>
 
-          {/* Content placeholder */}
-          <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed">
-            <p>{blog.excerpt}</p>
-            <p className="mt-6 p-6 bg-gray-50 rounded-lg text-sm text-gray-500 italic">
-              Full blog content will be added here. This is a placeholder for the &ldquo;{blog.title}&rdquo; article.
-            </p>
-          </div>
+          <div
+            className="prose max-w-none"
+            dangerouslySetInnerHTML={{ __html: blog.content }}
+          />
 
           {/* Back link */}
           <div className="mt-12 pt-8 border-t border-gray-200">

@@ -26,7 +26,9 @@ export default function AboutUsPage() {
             <div>
               <h1 className="text-4xl md:text-5xl font-bold text-brand-navy font-display">About Us</h1>
               <p className="mt-2 flex items-center gap-1 text-lg text-gray-600">
-                <img src="/images/icons/location.png" alt="" className="w-5 h-5" />
+                <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 96 960 960" width="24">
+                  <path d="M480.089 566Q509 566 529.5 545.411q20.5-20.588 20.5-49.5Q550 467 529.411 446.5q-20.588-20.5-49.5-20.5Q451 426 430.5 446.589q-20.5 20.588-20.5 49.5Q410 525 430.589 545.5q20.588 20.5 49.5 20.5ZM480 897q133-121 196.5-219.5T740 504q0-117.79-75.292-192.895Q589.417 236 480 236t-184.708 75.105Q220 386.21 220 504q0 75 65 173.5T480 897Zm0 79Q319 839 239.5 721.5T160 504q0-150 96.5-239T480 176q127 0 223.5 89T800 504q0 100-79.5 217.5T480 976Zm0-472Z"></path>
+                </svg>
                 Toronto, Canada
               </p>
               <p className="mt-6 text-gray-700 leading-relaxed">
@@ -81,39 +83,59 @@ export default function AboutUsPage() {
         </div>
       </section>
 
-      {/* Our Objective */}
-      <section className="py-20">
-        <div className="max-w-inner-content mx-auto px-6 lg:px-20">
-          <SectionHeading title="Our Objective" />
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
-            {[
-              {
-                title: 'Innovation',
-                desc: 'We continuously innovate to deliver cutting-edge solutions that drive business growth and efficiency.',
-                icon: '/images/icons/innovation.png',
-              },
-              {
-                title: 'Quality',
-                desc: 'Every product and service is built with attention to detail and adherence to the highest quality standards.',
-                icon: '/images/icons/quality.png',
-              },
-              {
-                title: 'Support',
-                desc: 'Our dedicated support team ensures you get help whenever you need it, with response within 24 hours.',
-                icon: '/images/icons/support.png',
-              },
-            ].map((item) => (
-              <div key={item.title} className="bg-white rounded-xl shadow-lg p-8 text-center card-hover">
-                <div className="w-16 h-16 mx-auto mb-4">
-                  <img src={item.icon} alt={item.title} className="w-full h-full object-contain" />
-                </div>
-                <h3 className="text-xl font-semibold text-brand-navy mb-3">{item.title}</h3>
-                <p className="text-sm text-gray-600">{item.desc}</p>
-              </div>
-            ))}
+   
+
+      {/* CEO Corner */}
+      <section id="values" className="w-full hidden md:block mt-24">
+      <h2 className="text-center my-16 text-[#1A3454] drop-shadow-xl text-4xl font-bold">Our Objective</h2>
+      <div className="grid h-[400px] lg:px-44 grid-cols-2 ">
+        <div className="left border-r-2 border-dashed border-gray-500">
+          <div data-aos="flip-right" className="bg-white shadow-lg mx-5 lg:mx-10 pb-4 px-5 mt-10 mission aos-init aos-animate">
+            <h4 className="py-2 drop-shadow-md text-gray-800 text-xl md:text-2xl font-bold">Our Goal</h4>
+            <p className="text-sm lg:text-lg">
+              “Simplifying complexity” is our motto at Techneith where we ensure that through our various IT solutions
+              we
+              can make your life easier.
+            </p>
           </div>
         </div>
-      </section>
+
+        <div className="right relative border-dashed border-l-2 border-gray-500">
+          <div data-aos="flip-left" className="bg-white absolute bottom-10 shadow-lg mx-5 lg:mx-10 pb-4 px-5 mt-10 mission aos-init aos-animate">
+            <h4 className="py-2 text-gray-800 text-xl md:text-2xl drop-shadow-md font-bold">Our Vision</h4>
+            <p className="text-sm lg:text-lg">
+              Our mission is to revolutionise the way organisations use technology to promote development and success.
+              To
+              establish ourselves as the industry's premier supplier of cutting-edge IT solutions that help businesses
+              succeed. To create a world where technology is available and cost-effective for organisations of all
+              sizes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div className="mx-5 lg:mx-24 xl:mx-52 flex flex-col lg:flex-row justify-center items-center">
+
+          <img className="w-[175px] shadow-xl rounded-full" loading="lazy" src="/images/team/nikhil.jpeg" alt="nikhil"/>
+
+          <div className=" mt-6  lg:ml-6">
+            <div data-aos="fade" className="flex items-center gap-3 aos-init aos-animate">
+              <div className="w-full">
+                <h5 className="text-2xl text-center lg:text-start text-[#1A3454] font-bold">Nikhil Agarwal</h5>
+                <p className="text-center lg:text-start font-semibold">CEO &amp; Founder</p>
+              </div>
+            </div>
+            <p data-aos="fade-up" className="mt-4 text-justify md:mt-1 lg:text-start aos-init aos-animate">Nikhil started his journey as a solo
+              freelancer back in 2017 and with perseverance and commitment he continued working on different projects
+              until he stumbled upon Odoo and decided to keep building on odoo ecosystem. Slowly the team started
+              expanding and he wanted to work on innovative ideas which can impact positively the Odoo domain. Having
+              worked with many customers and helping them implement odoo in the organization and with a solid team to
+              prepare data analytics connectors such as Tableau, Power BI, he is sure make a mark in the industry and
+              offer professional services which actually benefit the customer.
+              <br/> In his free time he enjoys travelling, learning music and making friends at events.
+            </p>
+          </div>
+        </div>
     </>
   );
 }

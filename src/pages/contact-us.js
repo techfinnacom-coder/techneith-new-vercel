@@ -24,7 +24,7 @@ export default function ContactUsPage() {
         <div className="max-w-inner-content mx-auto px-6 lg:px-20">
           <div className="flex flex-col md:flex-row items-center gap-10">
             <div className="w-full md:w-1/2 flex justify-center">
-              <img src="/images/contact-hero.png" alt="Contact Us" className="max-w-xs w-full" loading="lazy" />
+              <img src="/images/contact-us.png" alt="Contact Us" className="max-w-xs w-full" loading="lazy" />
             </div>
             <div className="w-full md:w-3/5">
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-brand-navy font-display leading-tight">

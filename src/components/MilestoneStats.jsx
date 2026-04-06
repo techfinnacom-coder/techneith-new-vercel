@@ -21,7 +21,8 @@ export default function MilestoneStats({ milestones }) {
           className={`bg-white shadow-lg rounded-xl py-10 flex flex-col items-center justify-center gap-3 transition-all duration-500 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'}`}
           style={{ transitionDelay: `${i * 100}ms` }}
         >
-          <img src={`/images/milestone-${i + 1}.png`} alt={m.label} className="w-12 h-12" />
+          <div
+          dangerouslySetInnerHTML={{ __html: m.icon }}></div>
           <span className="text-2xl font-bold text-brand-navy">{m.value}</span>
           <span className="text-sm text-gray-600 font-medium uppercase tracking-wide text-center px-2">{m.label}</span>
         </div>
