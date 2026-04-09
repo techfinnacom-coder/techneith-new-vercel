@@ -74,7 +74,7 @@ export default function Header() {
                 </Link>
                 {activeMenu === "products" && (
                   <div
-                    className="absolute left-1/2 -translate-x-1/2 top-full w-[860px] z-50"
+                    className="absolute left-1/2 -translate-x-[25%] top-full w-[860px] z-50"
                     onMouseEnter={() => handleMouseEnter("products")}
                     onMouseLeave={handleMouseLeave}
                   >
@@ -151,7 +151,7 @@ export default function Header() {
                 </Link>
                 {activeMenu === "services" && (
                   <div
-                    className="absolute left-1/2 -translate-x-1/2 top-full w-[750px] z-50"
+                    className="absolute left-1/2 -translate-x-[35%] top-full w-[750px] z-50"
                     onMouseEnter={() => handleMouseEnter("services")}
                     onMouseLeave={handleMouseLeave}
                   >

@@ -186,7 +186,7 @@ export const SERVICES = [
     description:
       "We specialize in building modern React-based interfaces integrated with Odoo for powerful, dynamic user experiences.",
     icon: "react",
-    image: "/images/service/react.png",
+    image: "/images/react.png",
   },
 ];
 
